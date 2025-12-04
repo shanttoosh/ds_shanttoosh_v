@@ -1,6 +1,6 @@
 # 🚀 Web3 Trading Behavior vs Market Sentiment Analysis
 
-**Author:** Shanttoosh V  
+**Done By:** Shanttoosh V  
 **Date:** December 2024  
 **Assignment:** Web3 Trading Team - Data Science Task
 
@@ -136,7 +136,7 @@ python run_analysis.py
 
 ---
 
-## 🙏 Acknowledgments
+##  Acknowledgments
 
 - Bitcoin Fear & Greed Index data source
 - Hyperliquid trading platform data
